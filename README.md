@@ -23,7 +23,7 @@ An interactive 3D model of the solar system built in **Unity**. The Sun, eight p
 |---|---|
 | Focus the camera on a planet, moon, or object | **Left click** on it |
 | Return the camera to the Sun | **Right click** |
-| Take a screenshot | **S** (in the Unity Editor) |
+| Take a screenshot | **C** (in the Unity Editor) |
 
 ## 📥 Download and Play
 
